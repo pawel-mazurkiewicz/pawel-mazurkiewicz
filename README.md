@@ -20,7 +20,6 @@ name: Paweł
 role: Senior DevOps Engineer
 location: Gdańsk, Poland
 company: Xebia Software Sp. z o.o.
-client: BCG
 languages: [Polish (Native), English (C1)]
 current_focus:
   - Software development
