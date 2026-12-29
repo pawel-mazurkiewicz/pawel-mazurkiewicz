@@ -13,7 +13,7 @@
 
 ## About Me
 
-Senior DevOps Engineer based in Gdańsk, Poland — currently at **Xebia Software** working for **Boston Consulting Group**. 10+ years building cloud infrastructure, automating deployments, and keeping things running at scale. Now deeply invested in the new frontiers of AI/ML technologies and their practical applications both with cloud and local providers.
+Senior DevOps Engineer based in Gdańsk, Poland — currently at **Xebia Software** working for **Trust Payments**. 11+ years building cloud infrastructure, automating deployments, and keeping things running at scale. Now deeply invested in the new frontiers of AI/ML technologies and their practical applications both with cloud and local providers.
 
 ```yaml
 name: Paweł
