@@ -32,7 +32,7 @@ Maker of [Proxly](https://proxly.chillaid.art) — an intelligent browser choose
 
 Maker of [Skillworks](https://github.com/pawel-mazurkiewicz/skillworks) - a project aware skills workspace for agents
 
-A dude that ported [Pixal3D](https://github.com/pawel-mazurkiewicz/Pixal3D-mac) to Apple Silicon.
+The dude that ported [Pixal3D](https://github.com/pawel-mazurkiewicz/Pixal3D-mac) to Apple Silicon.
 
 Come visit my [blog](https://blog.chillaid.art).
 
@@ -86,9 +86,12 @@ Come visit my [blog](https://blog.chillaid.art).
 
 ## Experience
 
-### **Platform Engineering** @ Xebia for Boston Consulting Group *(current)*
-- Maintaining, developing and supporting Azure platform at BCG
-- Building AI agents for internal use
+### **Platform Engineering** @ Xebia for Trust Payments *(current)*
+- Migrating legacy solution to a modernized platform with a streamlined and optimized imaging process
+
+### **Platform Engineering** @ Xebia for Boston Consulting Group
+- Maintained, developed and supported Azure platform at BCG
+- Built AI agents for internal use
 
 ### **Travel Platform Infrastructure** @ Xebia
 - Maintaining and developing a unified platform for a major Dutch travel company
